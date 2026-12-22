@@ -3,176 +3,273 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sutanshu Raj - AI Applied Research</title>
+    <title>Sutanshu Raj | Applied Researcher, LLM Pre- and Post-Training</title>
+    <meta name="description" content="Sutanshu Raj: applied researcher working on LLM pre- and post-training (continual pretraining, tokenizer adaptation, reinforcement learning, reward design, fine-tuning and evaluation).">
+    <meta property="og:title" content="Sutanshu Raj | Applied Researcher">
+    <meta property="og:description" content="LLM pre- and post-training: continual pretraining, tokenizer adaptation, reinforcement learning, reward design and evaluation.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sutanshuraj.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="main.css">
+    <link rel="stylesheet" href="main.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Sutanshu Raj</h1>
-            <p class="title">AI Research Lead</p>
-            <nav class="main-nav">
-                <a href="index.html" class="nav-link active">Home</a>
-                <a href="professional.html" class="nav-link">Experience & Education</a>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="#top" class="brand">Sutanshu Raj</a>
+            <nav class="main-nav" aria-label="Sections">
+                <a href="#research">Research</a>
+                <a href="#experience">Experience</a>
+                <a href="#publications">Publications</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
             </nav>
         </div>
     </header>
 
-    <main class="container">
-        <section id="about">
-            <h2>About</h2>
-            <p>AI Research Lead with 11+ years of experience building and scaling ML/AI products. Proficient in RAG systems, knowledge graphs, agentic AI, computer vision, and NLP. Led product and technology at an AI startup that raised $3.5M and scaled to 50+ employees. Currently focused on building domain-specialized LLMs and multi-agent systems for enterprise applications.</p>
-            <div class="featured-in">
-                <span class="featured-label">Featured in</span>
-                <div class="press-links">
-                    <a href="https://economictimes.indiatimes.com/small-biz/startups/features/instoried-predicts-success-rate-of-content-invokes-right-set-of-emotions-in-customers/articleshow/73116816.cms" target="_blank" rel="noopener">Economic Times</a>
-                    <a href="https://www.entrepreneur.com/en-in/news-and-trends/funding-alert-ai-driven-vernacular-start-up-instoried/345309" target="_blank" rel="noopener">Entrepreneur</a>
-                    <a href="https://inc42.com/company/instoried/" target="_blank" rel="noopener">Inc42</a>
-                    <a href="https://www.vccircle.com/ai-based-vernacular-content-startup-instoried-gets-vc-funding" target="_blank" rel="noopener">VCCircle</a>
-                    <a href="https://www.kmworld.com/Articles/News/News/Instoried-secures-%248-million-in-latest-funding-round-to-amplify-its-content-enhancement-portfolio-149774.aspx" target="_blank" rel="noopener">KMWorld</a>
-                </div>
+    <main id="top">
+        <section class="hero container">
+            <p class="eyebrow">Applied Researcher &middot; LLM Pre- and Post-Training</p>
+            <h1>Sutanshu Raj</h1>
+            <p class="lead">
+                I train and evaluate large language models, from continual pretraining and tokenizer adaptation to
+                supervised fine-tuning, reinforcement learning and reward design, with a focus on multilingual and
+                Indic models. Twelve years in machine learning, from imaging research and computer vision to
+                running product and technology at an LLM company and leading research teams.
+            </p>
+            <div class="hero-links">
+                <a class="button primary" href="#publications">Publications</a>
+                <a class="button" href="https://github.com/SutanshuRaj" target="_blank" rel="noopener">GitHub</a>
+                <a class="button" href="https://huggingface.co/SutanshuRaj" target="_blank" rel="noopener">Hugging Face</a>
+                <a class="button" href="https://www.linkedin.com/in/sutanshuraj/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <dl class="stats">
+                <div><dt>12+</dt><dd>years in machine learning</dd></div>
+                <div><dt>30B</dt><dd>reasoning model post-trained</dd></div>
+                <div><dt>1.5M</dt><dd>monthly users served</dd></div>
+                <div><dt>10</dt><dd>research papers</dd></div>
+            </dl>
+        </section>
+
+        <section id="research" class="container">
+            <h2>Research focus</h2>
+            <div class="cards three">
+                <article class="card">
+                    <h3>Reinforcement learning for multilingual models</h3>
+                    <p>GRPO across several environments on a 30B hybrid Mamba-Transformer mixture-of-experts model,
+                    and reward recipes that keep a model answering in the language it was asked in.</p>
+                </article>
+                <article class="card">
+                    <h3>Capability drift outside the reward</h3>
+                    <p>What post-training changes that the reward never measured: an Indic reading-comprehension score
+                    fell as English replies to Indic questions rose from 8.7% to 91.7%.</p>
+                </article>
+                <article class="card">
+                    <h3>Tokenizers and continual pretraining</h3>
+                    <p>Expanding a tokenizer in place for Indian languages (38.6% fewer tokens per word), then continual
+                    pretraining that keeps the original model's English.</p>
+                </article>
+            </div>
+            <div class="chips" aria-label="Methods">
+                <span>GRPO</span><span>Reward design</span><span>SFT</span><span>Continual pretraining</span>
+                <span>Tokenizer expansion</span><span>Model merging (TIES)</span><span>Mixture of experts</span>
+                <span>Multilingual evaluation</span><span>Speech (ASR, TTS)</span><span>RAG and agents</span>
             </div>
         </section>
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
-                <a href="https://github.com/SutanshuRaj/Voice-Search-Agent" target="_blank" rel="noopener" class="project-card">
-                    <div class="project-header">
-                        <h3>Layla - Voice Search Agent</h3>
-                        <span class="project-lang">Python</span>
+        <section id="experience" class="container">
+            <h2>Experience</h2>
+            <ol class="timeline">
+                <li>
+                    <div class="when">2026 &ndash; present</div>
+                    <div class="what">
+                        <h3>Lead Researcher <span class="org">Gnani.AI, Bangalore</span></h3>
+                        <p>Lead a team of ten on post-training research for a 30B hybrid Mamba-Transformer
+                        mixture-of-experts reasoning model for English and eight Indian languages, built on NVIDIA
+                        Nemotron-3-Nano. Co-developed its tokenizer expansion and continual pretraining, applied
+                        multi-environment GRPO with NeMo-RL, NeMo-Gym, Megatron-Core, vLLM and Ray, and run its
+                        34-benchmark evaluation.</p>
                     </div>
-                    <p>AI-powered document search and retrieval system with voice chat capabilities. Features hybrid search (semantic + keyword), multi-LLM support (OpenAI, Gemini, Mistral), and real-time voice interactions via Daily.co.</p>
-                    <div class="project-tags">
-                        <span>RAG</span>
-                        <span>Voice AI</span>
-                        <span>FastAPI</span>
-                        <span>Next.js</span>
+                </li>
+                <li>
+                    <div class="when">2025 &ndash; 2026</div>
+                    <div class="what">
+                        <h3>AI Product Lead <span class="org">Enterprise ERP software company</span></h3>
+                        <p>Defined the architecture of a no-code automation platform for Oracle ERP built on
+                        retrieval-augmented generation and agents, with Model Context Protocol servers orchestrating
+                        in-house agents, and led its technical pre-sales.</p>
                     </div>
-                </a>
+                </li>
+                <li>
+                    <div class="when">2024</div>
+                    <div class="what">
+                        <h3>Solutions Architect <span class="org">PiePie.AI, Delhi</span></h3>
+                        <p>Designed a real-time speech-to-speech system (streaming ASR, neural TTS, interruption
+                        handling) and a multi-agent RAG pipeline for structured medical documents.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="when">2019 &ndash; 2023</div>
+                    <div class="what">
+                        <h3>Chief of Product and Tech <span class="org">Instoried, Bangalore</span></h3>
+                        <p>Scaled a multilingual LLM content platform to 50+ employees and 1.5M monthly users across
+                        three funding rounds ($3.5M).</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="when">2017 &ndash; 2018</div>
+                    <div class="what">
+                        <h3>Chief of Technology <span class="org">ASADEL Technologies, Delhi</span></h3>
+                        <p>Airport face recognition and people tracking at 93% mAP; Tiny-YOLO on a drone-mounted
+                        Jetson TX2 with the Munich Airport Authority.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="when">2015 &ndash; 2017</div>
+                    <div class="what">
+                        <h3>Machine Learning Engineer <span class="org">Public Health Foundation of India, Gurgaon</span></h3>
+                        <p>Swasthya Slate, a point-of-care diagnostic device with OCR for health records, deployed in
+                        150+ rural clinics across three states.</p>
+                    </div>
+                </li>
+                <li>
+                    <div class="when">2012 &ndash; 2014</div>
+                    <div class="what">
+                        <h3>Research Assistant, Imaging <span class="org">Microsoft, Tampere</span></h3>
+                        <p>Demosaicing, tone-mapping and white-balance algorithms for Lumia phones; white balance ran
+                        25% faster.</p>
+                    </div>
+                </li>
+            </ol>
 
-                <a href="https://github.com/SutanshuRaj/Comprehensive-LLM-Fine-Tuning-Pipeline" target="_blank" rel="noopener" class="project-card">
-                    <div class="project-header">
-                        <h3>LLM Fine-Tuning Pipeline</h3>
-                        <span class="project-lang">Python</span>
-                    </div>
-                    <p>End-to-end data processing pipeline for fine-tuning LLMs on domain-specific documentation. Handles data ingestion, Claude-powered augmentation, Qdrant embeddings, Longformer training, and LLM-as-judge evaluation.</p>
-                    <div class="project-tags">
-                        <span>LLM</span>
-                        <span>Fine-tuning</span>
-                        <span>Qdrant</span>
-                        <span>Claude API</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/SutanshuRaj/Data-Processing-Agent" target="_blank" rel="noopener" class="project-card">
-                    <div class="project-header">
-                        <h3>Data Processing Agent</h3>
-                        <span class="project-lang">Rust</span>
-                    </div>
-                    <p>High-performance text preprocessing pipeline for LLM training data. Loads documents (MD, Parquet, PDF), chunks text to fit context windows, cleans noise, and deduplicates using Bloom filters.</p>
-                    <div class="project-tags">
-                        <span>Rust</span>
-                        <span>Data Pipeline</span>
-                        <span>LLM Training</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/SutanshuRaj/flask-Deploy" target="_blank" rel="noopener" class="project-card">
-                    <div class="project-header">
-                        <h3>Flask Deploy</h3>
-                        <span class="project-lang">Python</span>
-                    </div>
-                    <p>Production deployment patterns for Flask applications with Gunicorn, Docker, Kubernetes, and SSL configuration. Reference implementation for ML model serving.</p>
-                    <div class="project-tags">
-                        <span>Flask</span>
-                        <span>Docker</span>
-                        <span>Kubernetes</span>
-                    </div>
-                </a>
-            </div>
-            <p class="view-more"><a href="https://github.com/SutanshuRaj?tab=repositories" target="_blank" rel="noopener">View all repositories on GitHub</a></p>
+            <h3 class="subhead">Education</h3>
+            <ul class="education">
+                <li><strong>M.Sc. in Signal Processing</strong>, minor in Mathematics &middot; Tampere University of Technology, Finland &middot; 2012&ndash;2015</li>
+                <li><strong>Research Experience for Undergraduates</strong> &middot; Indian Institute of Technology Delhi &middot; 2011&ndash;2012</li>
+                <li><strong>B.Tech in Computer Science</strong> &middot; University School of Information Technology, Delhi &middot; 2007&ndash;2011</li>
+            </ul>
         </section>
 
-        <section id="publications">
-            <h2>Research Publications</h2>
-
-            <div class="publication">
-                <h3><a href="https://trepo.tuni.fi/handle/123456789/24245" target="_blank" rel="noopener">Foveated Non-Local Means Denoising of Color Images, with Cross-Channel Paradigm</a></h3>
-                <p class="pub-authors">Sutanshu Saksena Raj</p>
-                <p class="pub-meta">Master's Thesis, Tampere University of Technology, 2016</p>
-                <p class="pub-description">Extended the Foveated Non-local Means algorithm for color image denoising using a cross-channel approach that exploits RGB correlations, achieving improved contrast and sharpness while maintaining computational efficiency.</p>
-            </div>
-
-            <div class="publication">
-                <h3><a href="https://www.ijcaonline.org/volume10/number5/pxc3871997.pdf" target="_blank" rel="noopener">Image Denoising using a Novel Frobenius Norm Filter for a Class of Noises</a></h3>
-                <p class="pub-authors">Sutanshu Saksena Raj, Palak Jain, Divij Babbar</p>
-                <p class="pub-meta">International Journal of Computer Applications (IJCA), Volume 10, No. 5, 2010</p>
-                <p class="pub-description">Novel approach to image denoising using Frobenius norm-based filtering techniques for removing various noise types from digital images.</p>
-            </div>
+        <section id="publications" class="container">
+            <h2>Publications</h2>
+            <ul class="pubs">
+                <li>
+                    <span class="venue">arXiv 2026</span>
+                    <a href="https://arxiv.org/abs/2610.15371" target="_blank" rel="noopener">A Sovereign, Indic-First, Reasoning Model</a>
+                    <span class="authors"><b>S. Saksena Raj</b> et al. Technical report, first author.</span>
+                </li>
+                <li>
+                    <span class="venue">NeurIPS 2026 Workshop</span>
+                    <a href="https://arxiv.org/abs/2611.16228" target="_blank" rel="noopener">Indic-Task Gains and Regressions after Reinforcement Learning</a>
+                    <span class="authors"><b>S. Saksena Raj</b> et al. GlobalSouthAI.</span>
+                </li>
+                <li>
+                    <span class="venue">NeurIPS 2026 Workshop</span>
+                    <a href="https://arxiv.org/abs/2611.15717" target="_blank" rel="noopener">Outside the Purview of the Reward: Capability Drift in Multilingual Post-Training</a>
+                    <span class="authors"><b>S. Saksena Raj</b> et al. FLLMPT, poster.</span>
+                </li>
+                <li>
+                    <span class="venue">NeurIPS 2026 Workshop</span>
+                    <a href="https://arxiv.org/abs/2610.15373" target="_blank" rel="noopener">In-Place Indic Tokenizer Expansion and Continual Pretraining of Nemotron-3-Nano-30B-A3B</a>
+                    <span class="authors"><b>S. Saksena Raj</b> et al. GlobalSouthAI, co-author.</span>
+                </li>
+                <li>
+                    <span class="venue">AAAI 2027 Demo</span>
+                    <span class="title">GoudERP: An Open-Weight Language Model for Enterprise Resource Planning</span>
+                    <span class="authors"><b>S. Saksena Raj</b> et al. Independent research, co-author.</span>
+                </li>
+                <li>
+                    <span class="venue">AAAI 2027 Workshop</span>
+                    <a href="https://arxiv.org/abs/2612.05682" target="_blank" rel="noopener">Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks</a>
+                    <span class="authors">S. Senapati, P. Chatterjee, <b>S. Saksena Raj</b>, D. Maan, A. Benki. Security and Privacy Foundations for LLMs.</span>
+                </li>
+                <li>
+                    <span class="venue">ACML 2026 Workshop</span>
+                    <span class="title">From Tree Predictions to Plot Credits: Uncertainty in Drone-Based Agroforestry MRV</span>
+                    <span class="authors"><b>S. Saksena Raj</b>. SustainableML.</span>
+                </li>
+                <li>
+                    <span class="venue">M.Sc. thesis 2016</span>
+                    <a href="https://trepo.tuni.fi/handle/123456789/24245" target="_blank" rel="noopener">Foveated Non-Local Means Denoising of Color Images, with Cross-Channel Paradigm</a>
+                    <span class="authors"><b>S. Saksena Raj</b>. Tampere University of Technology.</span>
+                </li>
+                <li>
+                    <span class="venue">ICALIP 2010</span>
+                    <a href="https://doi.org/10.1109/icalip.2010.5683068" target="_blank" rel="noopener">Analysis of Wavelet Family with Frobenius Norm for the Removal of Impulse Noise</a>
+                    <span class="authors"><b>S. Saksena Raj</b>. IEEE International Conference on Audio, Language and Image Processing.</span>
+                </li>
+                <li>
+                    <span class="venue">IJCA 2010</span>
+                    <a href="https://doi.org/10.5120/1480-1997" target="_blank" rel="noopener">Image Denoising using a Novel Frobenius Norm Filter for a Class of Noises</a>
+                    <span class="authors"><b>S. Saksena Raj</b>, P. Jain, D. Babbar. International Journal of Computer Applications.</span>
+                </li>
+                <li>
+                    <span class="venue">IJCSI 2009</span>
+                    <span class="title">3D Propagation Algorithm and Artifact Reduction for Image-based Rendering with Depth Cameras</span>
+                    <span class="authors"><b>S. Saksena Raj</b>. International Journal of Computer Science Issues.</span>
+                </li>
+            </ul>
+            <p class="note">Full list on <a href="https://orcid.org/0009-0005-0787-8101" target="_blank" rel="noopener">ORCID</a>.</p>
         </section>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>AI/ML</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">Transformers</span>
-                        <span class="skill-tag">LangChain</span>
-                        <span class="skill-tag">RAG Systems</span>
-                        <span class="skill-tag">Knowledge Graph</span>
-                        <span class="skill-tag">LLMs</span>
-                        <span class="skill-tag">Computer Vision</span>
-                        <span class="skill-tag">NLP</span>
-                        <span class="skill-tag">OpenCV</span>
-                        <span class="skill-tag">TensorFlow</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Infrastructure</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">Qdrant</span>
-                        <span class="skill-tag">Supabase</span>
-                        <span class="skill-tag">AWS</span>
-                        <span class="skill-tag">GCP</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">PySpark</span>
-                        <span class="skill-tag">GitHub Actions</span>
-                    </div>
-                </div>
+        <section id="projects" class="container">
+            <h2>Open-source projects</h2>
+            <div class="cards two">
+                <a class="card link-card" href="https://github.com/SutanshuRaj/Voice-Search-Agent" target="_blank" rel="noopener">
+                    <h3>Voice Search Agent <span class="lang">Python</span></h3>
+                    <p>Document search with voice chat: hybrid semantic and keyword retrieval, several LLM back-ends,
+                    and real-time voice interaction.</p>
+                    <p class="tags">RAG &middot; Voice AI &middot; FastAPI &middot; Next.js</p>
+                </a>
+                <a class="card link-card" href="https://github.com/SutanshuRaj/Comprehensive-LLM-Fine-Tuning-Pipeline" target="_blank" rel="noopener">
+                    <h3>LLM Fine-Tuning Pipeline <span class="lang">Python</span></h3>
+                    <p>From documentation to a fine-tuned model: ingestion, LLM-assisted augmentation, embeddings,
+                    training and LLM-as-judge evaluation.</p>
+                    <p class="tags">Fine-tuning &middot; Qdrant &middot; Evaluation</p>
+                </a>
+                <a class="card link-card" href="https://github.com/SutanshuRaj/Data-Processing-Agent" target="_blank" rel="noopener">
+                    <h3>Data Processing Agent <span class="lang">Rust</span></h3>
+                    <p>Fast text preparation for LLM training: loading Markdown, Parquet and PDF, chunking, cleaning,
+                    and Bloom-filter deduplication.</p>
+                    <p class="tags">Rust &middot; Data pipelines</p>
+                </a>
+                <a class="card link-card" href="https://github.com/SutanshuRaj/flask-Deploy" target="_blank" rel="noopener">
+                    <h3>Flask Deploy <span class="lang">Python</span></h3>
+                    <p>Deployment patterns for model-serving apps with Gunicorn, Docker, Kubernetes and TLS.</p>
+                    <p class="tags">Docker &middot; Kubernetes</p>
+                </a>
             </div>
+            <p class="note"><a href="https://github.com/SutanshuRaj?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub &rarr;</a></p>
+        </section>
+
+        <section id="press" class="container">
+            <h2>Press</h2>
+            <p class="press">
+                <a href="https://economictimes.indiatimes.com/small-biz/startups/features/instoried-predicts-success-rate-of-content-invokes-right-set-of-emotions-in-customers/articleshow/73116816.cms" target="_blank" rel="noopener">Economic Times</a>
+                <a href="https://www.entrepreneur.com/en-in/news-and-trends/funding-alert-ai-driven-vernacular-start-up-instoried/345309" target="_blank" rel="noopener">Entrepreneur</a>
+                <a href="https://inc42.com/company/instoried/" target="_blank" rel="noopener">Inc42</a>
+                <a href="https://www.vccircle.com/ai-based-vernacular-content-startup-instoried-gets-vc-funding" target="_blank" rel="noopener">VCCircle</a>
+                <a href="https://www.kmworld.com/Articles/News/News/Instoried-secures-%248-million-in-latest-funding-round-to-amplify-its-content-enhancement-portfolio-149774.aspx" target="_blank" rel="noopener">KMWorld</a>
+            </p>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="social-links">
-                    <a href="mailto:sutanshuraj@gmail.com" class="social-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                        Email
-                    </a>
-                    <a href="https://www.linkedin.com/in/sutanshuraj/" target="_blank" rel="noopener" class="social-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                        LinkedIn
-                    </a>
-                    <a href="https://github.com/SutanshuRaj" target="_blank" rel="noopener" class="social-link">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                        GitHub
-                    </a>
-                </div>
-                <p class="copyright">Sutanshu Raj</p>
+    <footer id="contact" class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2>Contact</h2>
+                <p>Open to research collaborations and conversations about pre- and post-training multilingual models.</p>
             </div>
+            <ul class="contact-links">
+                <li><a href="mailto:sutanshuraj@gmail.com">sutanshuraj@gmail.com</a></li>
+                <li><a href="https://github.com/SutanshuRaj" target="_blank" rel="noopener">github.com/SutanshuRaj</a></li>
+                <li><a href="https://huggingface.co/SutanshuRaj" target="_blank" rel="noopener">huggingface.co/SutanshuRaj</a></li>
+                <li><a href="https://www.linkedin.com/in/sutanshuraj/" target="_blank" rel="noopener">linkedin.com/in/sutanshuraj</a></li>
+                <li><a href="https://orcid.org/0009-0005-0787-8101" target="_blank" rel="noopener">ORCID 0009-0005-0787-8101</a></li>
+            </ul>
         </div>
+        <p class="container copyright">&copy; 2026 Sutanshu Raj</p>
     </footer>
 </body>
 </html>
