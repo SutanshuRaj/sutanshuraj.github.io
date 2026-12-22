@@ -90,9 +90,11 @@ a:hover { text-decoration: underline; }
 }
 
 /* Sections */
-section { padding: 56px 24px 0; }
+section { padding: 88px 24px 0; }
+section + section > h2:first-child { padding-top: 40px; border-top: 1px solid var(--border); }
+section#research > h2 { padding-top: 0; border-top: none; }
 h1 { font-size: clamp(2.4rem, 5vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.1; }
-h2 { font-size: 1.35rem; letter-spacing: -0.01em; margin-bottom: 22px; }
+h2 { font-size: 1.35rem; letter-spacing: -0.01em; margin-bottom: 32px; }
 h3 { font-size: 1.02rem; font-weight: 600; line-height: 1.4; }
 p { color: var(--muted); }
 
@@ -142,7 +144,7 @@ p { color: var(--muted); }
 
 /* Experience timeline */
 .timeline { list-style: none; border-left: 2px solid var(--border); margin-left: 6px; }
-.timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 0 0 26px 22px; position: relative; }
+.timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 20px; padding: 0 0 34px 22px; position: relative; }
 .timeline li::before {
     content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px;
     border-radius: 50%; background: var(--bg); border: 2px solid var(--accent);
@@ -151,13 +153,16 @@ p { color: var(--muted); }
 .what p { font-size: 0.94rem; margin-top: 4px; }
 .org { display: block; font-weight: 500; color: var(--faint); font-size: 0.9rem; }
 
-.subhead { margin: 18px 0 12px; }
-.education { list-style: none; display: grid; gap: 8px; }
+.subhead {
+    font-size: 1.35rem; letter-spacing: -0.01em; margin: 64px 0 24px;
+    padding-top: 40px; border-top: 1px solid var(--border);
+}
+.education { list-style: none; display: grid; gap: 12px; }
 .education li { color: var(--muted); font-size: 0.94rem; }
 .education strong { color: var(--text); }
 
 /* Publications */
-.pubs { list-style: none; display: grid; gap: 14px; }
+.pubs { list-style: none; display: grid; gap: 22px; }
 .pubs li { display: grid; grid-template-columns: 170px 1fr; column-gap: 20px; }
 .pubs .venue {
     grid-row: span 2; font-size: 0.78rem; font-weight: 600; color: var(--accent);
@@ -167,7 +172,7 @@ p { color: var(--muted); }
 .pubs a:hover { color: var(--accent); }
 .pubs .authors { color: var(--faint); font-size: 0.88rem; }
 .pubs .authors b { color: var(--muted); font-weight: 600; }
-.note { margin-top: 18px; font-size: 0.9rem; }
+.note { margin-top: 28px; font-size: 0.9rem; }
 
 /* Press */
 .press { display: flex; flex-wrap: wrap; gap: 10px 22px; }
